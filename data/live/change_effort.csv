@@ -20,10 +20,12 @@ id,role,one_off_hours,ongoing_hours_yr,one_off_cost,ongoing_cost_yr,department,h
 6612abeb25860946,HR & Payroll Officer,1.4,0.23,77.0,12.83,HR & Payroll,55
 6612abeb25860946,Principal,0.53,0.13,133.33,33.33,Management,250
 6612abeb25860946,Solicitor,0.6,0.1,72.0,12.0,Legal,120
+68ad31312611843d,Conveyancer,0.5,0.0,37.5,0.0,Property,75
 6f92e9413d96a323,Accounts Officer,0.5,0.0,27.5,0.0,Accounts & Trust,55
 73ede1719198f463,IT Consultant,0.5,0.0,75.0,0.0,Privacy & IT,150
 84e3fe61f3668bc7,Accounts Officer,0.25,0.0,13.75,0.0,Accounts & Trust,55
 84e3fe61f3668bc7,HR & Payroll Officer,0.25,0.0,13.75,0.0,HR & Payroll,55
+86c290f5f5451ccf,HR & Payroll Officer,0.5,0.0,27.5,0.0,HR & Payroll,55
 8ba51d7f0d57e119,Compliance Officer,2.8,0.0,224.0,0.0,Compliance & AML,80
 8ba51d7f0d57e119,Solicitor,1.2,0.0,144.0,0.0,Legal,120
 8ccc882a35787ba5,Accounts Officer,0.5,0.0,27.5,0.0,Accounts & Trust,55
@@ -34,6 +36,11 @@ id,role,one_off_hours,ongoing_hours_yr,one_off_cost,ongoing_cost_yr,department,h
 a9d7c7aee2e3424c,IT Consultant,0.5,0.0,75.0,0.0,Privacy & IT,150
 b4babc90fdcae53a,Conveyancer,0.5,0.0,37.5,0.0,Property,75
 b587ad29ca514734,Accounts Officer,0.5,0.0,27.5,0.0,Accounts & Trust,55
+bb01a73822ffa2ce,Compliance Officer,12.0,4.0,960.0,320.0,Compliance & AML,80
+bb01a73822ffa2ce,IT Consultant,2.4,0.8,360.0,120.0,Privacy & IT,150
+bb01a73822ffa2ce,Practice Manager,2.4,0.8,168.0,56.0,Management,70
+bb01a73822ffa2ce,Principal,3.6,1.2,900.0,300.0,Management,250
+bb01a73822ffa2ce,Solicitor,3.6,1.2,432.0,144.0,Legal,120
 bca19ec0fae5433b,Accounts Officer,0.5,0.0,27.5,0.0,Accounts & Trust,55
 d0a09bbb8ed6290c,Conveyancer,0.5,0.0,37.5,0.0,Property,75
 da31e90a96619771,Accounts Officer,1.6,0.0,88.0,0.0,Accounts & Trust,55
@@ -43,6 +50,7 @@ da31e90a96619771,Solicitor,0.45,0.0,54.0,0.0,Legal,120
 dc66bd7d80245158,Accounts Officer,0.25,0.0,13.75,0.0,Accounts & Trust,55
 dc66bd7d80245158,HR & Payroll Officer,0.25,0.0,13.75,0.0,HR & Payroll,55
 e2dbbf1ccea01beb,Accounts Officer,0.5,0.0,27.5,0.0,Accounts & Trust,55
+ec85bef7dd58a151,HR & Payroll Officer,0.5,0.0,27.5,0.0,HR & Payroll,55
 f9e8bbb390b8c1bd,IT Consultant,0.5,0.0,75.0,0.0,Privacy & IT,150
 ff05e084ee4e46cb,Compliance Officer,5.6,1.4,448.0,112.0,Compliance & AML,80
 ff05e084ee4e46cb,Solicitor,2.4,0.6,288.0,72.0,Legal,120
